@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+   
+
+</head>
+<body>
+  <main>
+    <h1>Login Validator</h1>
+
+    <form id="form">
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <p class="error" id="emailError"></p>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <p class="error" id="passwordError"></p>
+      </div>
+
+      <button type="submit" id="btn">Validate</button>
+    </form>
+
+    <p id="success"></p>
+    <script src="script.js"></script> 
+  </main>
+</body>
+</html>
